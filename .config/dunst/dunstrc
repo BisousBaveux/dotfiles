@@ -33,13 +33,13 @@ timeout     = 4
 [urgency_normal]
 background  = "#0d0d0d"
 foreground  = "#e0d5c5"
-frame_color = "#C62828"
+frame_color = "#7B2FBE"
 timeout     = 6
 
 [urgency_critical]
 background  = "#0d0800"
 foreground  = "#e0d5c5"
-frame_color = "#FF6D00"
+frame_color = "#9D4EDD"
 timeout     = 0
 
 [shortcuts]

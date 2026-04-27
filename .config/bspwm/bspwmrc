@@ -24,8 +24,8 @@ bspc config focus_follows_pointer true
 bspc config window_gap             8
 bspc config border_width           1
 bspc config normal_border_color    "#1c1c1c"
-bspc config focused_border_color   "#C62828"
-bspc config presel_feedback_color  "#FF6D00"
+bspc config focused_border_color   "#7B2FBE"
+bspc config presel_feedback_color  "#9D4EDD"
 bspc config active_border_color    "#333333"
 
 # === REGLES FENETRES ===

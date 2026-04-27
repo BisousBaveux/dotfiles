@@ -15,11 +15,11 @@ foreground = "#e0d5c5"
 
 [colors.cursor]
 text   = "#0d0d0d"
-cursor = "#C62828"
+cursor = "#7B2FBE"
 
 [colors.normal]
 black   = "#0d0d0d"
-red     = "#C62828"
+red     = "#7B2FBE"
 green   = "#00b050"
 yellow  = "#FF6D00"
 blue    = "#1a3a5c"

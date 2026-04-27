@@ -3,11 +3,11 @@
 * {
     bg:           #0d0d0d;
     bg-alt:       #141414;
-    bg-sel:       #1a0505;
+    bg-sel:       #0d0514;
     fg:           #b0a090;
     fg-hi:        #ffffff;
     fg-dim:       #333333;
-    red:          #C62828;
+    red:          #7B2FBE;
     border-col:   #1c1c1c;
     font:         "monospace 11";
     background-color: transparent;

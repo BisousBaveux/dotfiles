@@ -1,0 +1,16 @@
+NERV:SYSTEM,,
+Terminal,alacritty,
+Neovim,alacritty -e nvim,
+Files,alacritty -e bash,
+^sep()
+NERV:APPS,,
+Rofi,rofi -show drun -theme ~/.config/rofi/nerv.rasi,
+Pavucontrol,pavucontrol,
+^sep()
+NERV:POWER,,
+Reload WM,bspc wm -r,
+Reload Bar,~/.config/polybar/launch.sh,
+^sep()
+Logout,bspc quit,
+Reboot,systemctl reboot,
+Shutdown,systemctl poweroff,

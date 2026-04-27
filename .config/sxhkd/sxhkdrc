@@ -1,0 +1,59 @@
+# ~/.config/sxhkd/sxhkdrc — NERV keybindings
+
+# === APPLICATIONS ===
+super + Return
+    alacritty
+super + d
+    rofi -show drun -theme ~/.config/rofi/nerv.rasi
+super + r
+    rofi -show run -theme ~/.config/rofi/nerv.rasi
+super + Tab
+    rofi -show window -theme ~/.config/rofi/nerv.rasi
+super + shift + e
+    ~/.config/rofi/scripts/powermenu.sh
+super + shift + Return
+    alacritty -e nvim
+
+# === VOLUME ===
+XF86AudioRaiseVolume
+    ~/.config/polybar/scripts/vol.sh up
+XF86AudioLowerVolume
+    ~/.config/polybar/scripts/vol.sh down
+XF86AudioMute
+    ~/.config/polybar/scripts/vol.sh mute
+
+# === BSPWM ===
+super + shift + r
+    bspc wm -r
+super + shift + q
+    bspc node -c
+super + shift + t
+    bspc node -t tiled
+super + shift + f
+    bspc node -t floating
+super + f
+    bspc node -t fullscreen
+
+# === FOCUS ===
+super + {h,j,k,l}
+    bspc node -f {west,south,north,east}
+super + {Left,Down,Up,Right}
+    bspc node -f {west,south,north,east}
+
+# === DEPLACER ===
+super + shift + {h,j,k,l}
+    bspc node -s {west,south,north,east}
+
+# === WORKSPACES ===
+super + {1-5}
+    bspc desktop -f '^{1-5}'
+super + shift + {1-5}
+    bspc node -d '^{1-5}' --follow
+
+# === RESIZE ===
+super + alt + {h,j,k,l}
+    bspc node -z {left -20 0,bottom 0 20,top 0 -20,right 20 0}
+
+# === SCREENSHOT ===
+Print
+    scrot '%Y-%m-%d_%H%M%S.png' -e 'mv $f ~/Pictures/'

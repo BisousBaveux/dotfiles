@@ -1,0 +1,44 @@
+# ~/.config/alacritty/alacritty.toml — NERV theme
+
+[window]
+padding = { x = 8, y = 8 }
+opacity = 0.95
+decorations = "none"
+
+[font]
+normal = { family = "monospace", style = "Regular" }
+size = 12.0
+
+[colors.primary]
+background = "#0d0d0d"
+foreground = "#e0d5c5"
+
+[colors.cursor]
+text   = "#0d0d0d"
+cursor = "#C62828"
+
+[colors.normal]
+black   = "#0d0d0d"
+red     = "#C62828"
+green   = "#00b050"
+yellow  = "#FF6D00"
+blue    = "#1a3a5c"
+magenta = "#8b3a8b"
+cyan    = "#1a5c5c"
+white   = "#b8a99a"
+
+[colors.bright]
+black   = "#1c1c1c"
+red     = "#e53935"
+green   = "#00c853"
+yellow  = "#FF8F00"
+blue    = "#2979ff"
+magenta = "#ba68c8"
+cyan    = "#26c6da"
+white   = "#e0d5c5"
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
+
+[scrolling]
+history = 5000

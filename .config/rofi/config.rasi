@@ -1,0 +1,16 @@
+/* ~/.config/rofi/config.rasi */
+
+configuration {
+    modi:                "drun,run,window";
+    show-icons:          false;
+    terminal:            "alacritty";
+    drun-display-format: "{name}";
+    display-drun:        "APPS";
+    display-run:         "RUN";
+    display-window:      "WIN";
+    font:                "monospace 11";
+    case-sensitive:      false;
+    sort:                true;
+    matching:            "fuzzy";
+    sidebar-mode:        true;
+}

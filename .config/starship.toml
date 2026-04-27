@@ -1,0 +1,55 @@
+# ~/.config/starship.toml — NERV prompt
+
+add_newline = false
+
+format = "[NERV](bold red)[ $directory](fg:#b8a99a)[$git_branch](fg:#FF6D00)[$git_status](fg:#FF6D00)[$status](bold red) "
+right_format = "[$cmd_duration](fg:#555555)"
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol   = "[❯](bold red)"
+disabled       = false
+
+[directory]
+truncation_length = 3
+truncate_to_repo  = false
+format            = "[ $path ]($style)"
+style             = "fg:#b8a99a"
+
+[git_branch]
+format = "[ $symbol$branch ]($style)"
+symbol = " "
+style  = "fg:#FF6D00"
+
+[git_status]
+format     = "([$all_status$ahead_behind]($style) )"
+style      = "fg:#FF6D00"
+ahead      = "+"
+behind     = "-"
+modified   = "~"
+untracked  = "?"
+staged     = "*"
+conflicted = "!"
+
+[status]
+disabled   = false
+format     = "[ $status ]($style)"
+style      = "bold red"
+map_symbol = true
+
+[cmd_duration]
+min_time = 2000
+format   = "[ $duration]($style)"
+style    = "fg:#555555"
+
+[line_break]
+disabled = true
+
+[nodejs]
+disabled = true
+[python]
+disabled = true
+[rust]
+disabled = true
+[package]
+disabled = true

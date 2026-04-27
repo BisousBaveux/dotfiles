@@ -1,0 +1,100 @@
+/* ~/.config/rofi/nerv.rasi */
+
+* {
+    bg:           #0d0d0d;
+    bg-alt:       #141414;
+    bg-sel:       #1a0505;
+    fg:           #b0a090;
+    fg-hi:        #ffffff;
+    fg-dim:       #333333;
+    red:          #C62828;
+    border-col:   #1c1c1c;
+    font:         "monospace 11";
+    background-color: transparent;
+}
+
+window {
+    width:            520px;
+    background-color: @bg;
+    border:           2px 1px 1px 1px;
+    border-color:     @red;
+}
+
+mainbox {
+    spacing:  0;
+    children: [ inputbar, listview, mode-switcher ];
+}
+
+inputbar {
+    background-color: @bg;
+    border:           0 0 1px 0;
+    border-color:     @border-col;
+    children:         [ prompt, entry, case-indicator ];
+}
+
+prompt {
+    background-color: @red;
+    text-color:       #ffffff;
+    padding:          8px 12px;
+    vertical-align:   0.5;
+}
+
+entry {
+    padding:           8px 12px;
+    text-color:        @fg-hi;
+    placeholder:       "INITIALISATION SYSTEME...";
+    placeholder-color: @fg-dim;
+    cursor:            text;
+}
+
+case-indicator {
+    text-color: @fg-dim;
+    padding:    0 8px;
+}
+
+listview {
+    lines:        8;
+    fixed-height: false;
+    border:       0;
+    spacing:      0;
+}
+
+element {
+    padding:          7px 14px;
+    background-color: transparent;
+    text-color:       @fg;
+    border:           0 0 1px 0;
+    border-color:     @border-col;
+}
+
+element selected {
+    background-color: @bg-sel;
+    text-color:       @fg-hi;
+    border:           0 0 0 2px;
+    border-color:     @red;
+}
+
+element-text {
+    text-color:     inherit;
+    vertical-align: 0.5;
+}
+
+mode-switcher {
+    background-color: #080808;
+    border:           1px 0 0 0;
+    border-color:     @border-col;
+    spacing:          0;
+}
+
+button {
+    padding:          5px 14px;
+    text-color:       @fg-dim;
+    background-color: transparent;
+    border:           0 1px 0 0;
+    border-color:     @border-col;
+}
+
+button selected {
+    text-color:       @red;
+    background-color: @bg-alt;
+}
